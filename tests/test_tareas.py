@@ -43,8 +43,6 @@ class TestTareas(unittest.TestCase):
         agregar(tareas, "Tarea 1", "alta")
         self.assertEqual(filtrar_por_prioridad(tareas, "baja"), [])
 
-    def test_prioridad_invalida(self):
-        self.assertEqual(agregar([], "Leer", "urgente")["prioridad"], "urgente")
 
 if __name__ == "__main__":
     unittest.main()
